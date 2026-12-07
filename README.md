@@ -43,7 +43,7 @@ The application uses three MySQL databases:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/YOUR-USERNAME/Tourism-Management-System.git
+   git clone https://github.com/Pratheeksha-PJ/Tourism-Management-System.git
    ```
 
 2. Navigate to the project folder:
@@ -88,8 +88,3 @@ The project promotes responsible tourism and aligns with UN Sustainable Developm
 
 Developed as a Java-based Tourism Management System project.
 
----
-
-⭐ **If you like this project, don't forget to give it a star!**
-
-**Wanderlust Adventures – Explore More. Worry Less. Travel Better!** 🌍✈️
